@@ -1,0 +1,15 @@
+{
+  "name": "florametrics",
+  "description": "The Florametrics plugin for Claude.",
+  "owner": {
+    "name": "Florametrics",
+    "email": "support@florametrics.work"
+  },
+  "plugins": [
+    {
+      "name": "florametrics",
+      "source": "./",
+      "description": "Know if your A/B test win is real, and what to decide."
+    }
+  ]
+}

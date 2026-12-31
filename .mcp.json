@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "florametrics": {
+      "type": "http",
+      "url": "https://mcp.florametrics.work/mcp"
+    }
+  }
+}
