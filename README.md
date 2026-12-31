@@ -22,21 +22,25 @@ You need a Florametrics account. A free one is enough: no card.
 
 **In Claude (web and desktop):**
 
-1. Open Plugins, press Add and choose Add marketplace.
-2. Enter this repository as `florametrics/claude-plugin`.
-3. Choose Florametrics in the list and press Add.
-4. When Claude asks you to connect it, sign in to Florametrics and press Allow. If it does not ask, open Florametrics among your plugins, look under Connectors and press Connect.
+1. Open Plugins, find Florametrics in Claude's directory and press Add.
+2. When Claude asks you to connect it, sign in to Florametrics and press Allow. If it does not ask, open Florametrics among your plugins, look under Connectors and press Connect.
 
-On a Team or Enterprise plan of Claude, an Owner decides whether people may add plugins, and adds the connector once for everyone. Each person then connects with their own Florametrics login.
+On a Team or Enterprise plan of Claude, an Owner chooses which plugins people see, and adds the connector once for everyone. Each person then connects with their own Florametrics login.
 
-**In Claude Code:** add this repository as a marketplace, then install the plugin:
+**In Claude Code:** run this in your terminal. If the plugin is not found, update Claude Code and try again.
+
+```
+claude plugin install florametrics@anthropic-plugin-directory
+```
+
+Then start Claude Code, run `/mcp`, choose florametrics, sign in and press Allow.
+
+**From this repository,** if you do not see the directory: in Claude, open Plugins, press Add, choose Add marketplace and enter `florametrics/claude-plugin`, then choose Florametrics in the list and press Add. In Claude Code:
 
 ```
 /plugin marketplace add florametrics/claude-plugin
 /plugin install florametrics@florametrics
 ```
-
-Run `/mcp`, choose florametrics, sign in and press Allow.
 
 Step by step: https://florametrics.work/claude
 
