@@ -9,9 +9,11 @@
     "url": "https://florametrics.work"
   },
   "homepage": "https://florametrics.work/claude",
+  "repository": "https://github.com/florametrics/claude-plugin",
   "license": "MIT",
   "keywords": ["ab-testing", "experiments", "statistics", "product-management", "analytics"],
   "documentationUrl": "https://florametrics.work/claude",
+  "supportUrl": "https://github.com/florametrics/claude-plugin#help",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://florametrics.work/privacy",
   "termsOfServiceUrl": "https://florametrics.work/terms"
